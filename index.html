@@ -7,24 +7,24 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Navbar -->
     <header class="site-header">
         <nav class="floating-nav" aria-label="Navigasi utama">
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-menu">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span class="sr-only">Buka menu</span>
-            </button>
-
             <div class="nav-menu" id="main-menu">
-                <a href="#home" aria-current="page">Home</a>
+                <a href="#home" aria-label="Home" aria-current="page" class="home-link">
+                    <svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10M9.5 19.5v-6h5v6"/>
+                    </svg>
+                </a>
                 <a href="#tentang">Tentang</a>
                 <a href="#fitur">Fakta Sejarah</a>
                 <a href="#simpulan">Simpulan</a>
             </div>
         </nav>
     </header>
+    <!-- End navbar -->
 
+    <!-- Main content -->
     <main>
         <section class="hero page-section" id="home" aria-labelledby="hero-title">
             <div class="hero-lines hero-lines-left" aria-hidden="true"></div>
@@ -33,7 +33,7 @@
             <div class="hero-title">
                 <p class="eyebrow">Cosantra</p>
                 <h1 id="hero-title">Bahagia<br>Sepanjang<br>Umur</h1>
-                <p class="hero-author">Al Habib Ali<br><span>Zeinal Abidin Al-Hamid</span></p>
+                <p class="hero-author"><span>Prof. Dr. K.H.</span><br>Nasaruddin Umar, M.A.</p>
             </div>
 
             <div class="hero-person">
@@ -48,6 +48,7 @@
         <section class="content-section page-section" id="tentang" aria-labelledby="tentang-title">
             <h2 id="tentang-title">Tentang</h2>
         </section>
+        
         <section class="content-section page-section" id="fitur" aria-labelledby="fitur-title">
             <h2 id="fitur-title">Fakta Sejarah</h2>
         </section>
@@ -55,6 +56,7 @@
             <h2 id="simpulan-title">Simpulan</h2>
         </section>
     </main>
+    <!-- End main content -->
 
     <script src="script.js"></script>
 </body>
