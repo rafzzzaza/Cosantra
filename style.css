@@ -1,11 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
 
-:root {
-    font-family: 'DM Sans', sans-serif;
-    color: #174b3a;
-    background: #e8edf4;
-}
-
+/* ================= PENGATURAN DASAR HALAMAN ================= */
 * {
     box-sizing: border-box;
 }
@@ -15,59 +10,57 @@ html {
 }
 
 body {
-    min-width: 320px;
-    min-height: 100vh;
     margin: 0;
-    background: #e8edf4;
+    min-width: 320px;
+    font-family: 'DM Sans', sans-serif;
+    color: #17513d;
+    background-color: #e8edf4;
 }
 
+/* ================= 1. MENU NAVIGASI (NAVBAR) ================= */
 .site-header {
     position: fixed;
+    top: 24px;
+    left: 20px;
+    right: 20px;
     z-index: 10;
     display: flex;
     justify-content: center;
-    top: 24px;
-    right: 20px;
-    left: 20px;
 }
 
 .floating-nav {
     display: flex;
     align-items: center;
-    width: fit-content;
-    max-width: 100%;
-    min-height: 68px;
-    margin: 0 auto;
-    padding: 8.8px 11.2px;
-    border: 1px solid rgba(255, 255, 255, 0.8);
+    padding: 9px 11px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    background-color: rgba(255, 255, 255, 0.82);
     box-shadow: 0 24px 48px rgba(39, 67, 48, 0.14);
-    backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px); /* Efek kaca buram */
 }
 
 .nav-menu {
     display: flex;
-    gap: 5.6px;
-    width: auto;
+    gap: 6px;
 }
 
 .nav-menu a {
     padding: 12px 16px;
     border-radius: 999px;
     color: #526158;
-    font-size: 14.4px;
+    font-size: 14px;
     font-weight: 500;
     text-decoration: none;
-    transition: color 180ms ease, background-color 180ms ease;
+    transition: 0.2s ease;
 }
 
 .nav-menu .home-link {
-    display: grid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 43px;
     height: 43px;
     padding: 10px;
-    place-items: center;
 }
 
 .home-icon {
@@ -80,80 +73,105 @@ body {
     stroke-linejoin: round;
 }
 
+
 .nav-menu a:hover,
-.nav-menu a:focus-visible,
 .nav-menu a.is-active {
-    color: #1d4730;
-    background: #e6f0e5;
-    outline: none;
+    color: #17513d;
+    background-color: #e6f0e5;
 }
 
-.nav-menu a::after {
-    display: none;
-}
-
+/* ================= 2. HALAMAN UTAMA (HERO) ================= */
 .hero {
     position: relative;
-    display: grid;
-    grid-template-columns: minmax(272px, 1fr) minmax(288px, 1.4fr) minmax(208px, 0.9fr);
+    display: flex; /* Menyusun 3 kotak sejajar ke samping */
     align-items: center;
     width: 100%;
     min-height: 100vh;
-    max-width: none;
-    margin: 0 auto;
-    padding: 128px clamp(32px, 5vw, 96px) 64px;
+    padding: 128px 5% 64px;
     overflow: hidden;
-    isolation: isolate;
 }
 
 .page-section {
     scroll-margin-top: 96px;
 }
 
-.hero-lines {
+/* Hiasan 3 Lingkaran Kiri */
+.lingkaran-kiri-1,
+.lingkaran-kiri-2,
+.lingkaran-kiri-3 {
     position: absolute;
     z-index: -1;
-    width: 672px;
-    height: 672px;
     border: 1px solid rgba(48, 93, 76, 0.16);
     border-radius: 50%;
     pointer-events: none;
 }
 
-.hero-lines::before,
-.hero-lines::after {
-    position: absolute;
-    inset: 24px;
-    border: inherit;
-    border-radius: inherit;
-    content: '';
-}
-
-.hero-lines::after {
-    inset: 48px;
-}
-
-.hero-lines-left {
+.lingkaran-kiri-1 {
+    width: 672px;
+    height: 672px;
     top: 7%;
     left: -496px;
 }
 
-.hero-lines-right {
+.lingkaran-kiri-2 {
+    width: 624px;
+    height: 624px;
+    top: 10%;
+    left: -472px;
+}
+
+.lingkaran-kiri-3 {
+    width: 576px;
+    height: 576px;
+    top: 13%;
+    left: -448px;
+}
+
+/* Hiasan 3 Lingkaran Kanan */
+.lingkaran-kanan-1,
+.lingkaran-kanan-2,
+.lingkaran-kanan-3 {
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(48, 93, 76, 0.16);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.lingkaran-kanan-1 {
+    width: 672px;
+    height: 672px;
     right: -400px;
     bottom: -272px;
 }
 
+.lingkaran-kanan-2 {
+    width: 624px;
+    height: 624px;
+    right: -376px;
+    bottom: -248px;
+}
+
+.lingkaran-kanan-3 {
+    width: 576px;
+    height: 576px;
+    right: -352px;
+    bottom: -224px;
+}
+
+/* Kotak 1 */
 .hero-title {
+    width: 30%;
     position: relative;
     z-index: 2;
 }
 
 .eyebrow {
-    margin: 0 0 19.2px;
+    margin: 0 0 19px;
     color: #5b7d70;
-    font-size: 11.52px;
+    font-size: 12px;
     font-weight: 700;
-    letter-spacing: 0.16em;
+    letter-spacing: 2px;
     text-transform: uppercase;
 }
 
@@ -161,68 +179,69 @@ h1 {
     margin: 0;
     color: #17513d;
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(48px, 6vw, 112px);
-    line-height: 0.89;
-    letter-spacing: -0.08em;
+    font-size: 80px;
+    line-height: 0.9;
+    letter-spacing: -4px;
 }
 
 .hero-author {
     margin: 32px 0 0;
     color: #17513d;
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(19.2px, 2vw, 32px);
+    font-size: 26px;
     font-style: italic;
     line-height: 1.05;
 }
 
 .hero-author span {
     font-family: 'DM Sans', sans-serif;
-    font-size: 10.4px;
+    font-size: 11px;
     font-style: normal;
-    letter-spacing: 0.13em;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
 }
 
+/* Kotak 2 */
 .hero-person {
-    align-self: center;
-    width: 170%;
-    height: auto;
-    margin-left: -35%;
+    width: 42%;
+    display: flex;
+    justify-content: center;
 }
 
 .person-image {
     display: block;
-    width: 100%;
+    width: 165%;
+    max-width: none;
     height: auto;
-    /* object-fit: contain; */
-    /* object-position: center top; */
-    /* filter: saturate(0.7) contrast(0.95); */
-    /* mix-blend-mode: multiply; */
-    /* -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 7%, #000 89%, transparent 100%); */
-    mask-image: linear-gradient(to bottom, transparent 0, #000 7%, #000 89%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 89%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 89%, transparent 100%);
 }
 
+/* Kotak 3 */
 .hero-info {
-    align-self: center;
+    width: 28%;
     position: relative;
     z-index: 3;
-    padding: 0 0 0 16px;
+    padding-left: 16px;
 }
 
-.hero-info > p {
+.kotak-kutipan {
     position: relative;
+    max-width: 256px;
     padding: 28px 20px 22px;
     border-radius: 20px;
-    background: rgba(232, 237, 244, 0.88);
-    max-width: 256px;
-    margin: 0 0 40px;
+    background-color: rgba(232, 237, 244, 0.88);
+}
+
+.kotak-kutipan p {
+    margin: 0;
     color: #244e40;
-    font-size: 14.4px;
+    font-size: 14px;
     line-height: 1.65;
 }
 
-.hero-info > p::before,
-.hero-info > p::after {
+.petik-buka,
+.petik-tutup {
     position: absolute;
     color: #5b7d70;
     font-family: 'Playfair Display', Georgia, serif;
@@ -230,58 +249,48 @@ h1 {
     line-height: 0.7;
 }
 
-.hero-info > p::before {
+.petik-buka {
     top: 10px;
     left: 14px;
-    content: '\201C';
 }
 
-.hero-info > p::after {
+.petik-tutup {
     right: 14px;
     bottom: 4px;
-    content: '\201D';
 }
 
+/* ================= 3. BAGIAN KONTEN UMUM & PROFIL ================= */
 .content-section {
-    display: grid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     min-height: 100vh;
-    place-content: center;
     padding: 112px 24px 64px;
 }
 
 .content-section h2 {
-    margin: 0;
+    margin: 0 0 20px;
     color: #17513d;
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(32px, 5vw, 64px);
+    font-size: 56px;
 }
 
 .profile-wrap {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-areas:
-        "photo heading"
-        "photo text";
-    justify-content: space-around;
-    gap: 16px 64px;
-    width: min(1200px, 100%);
+    display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 64px;
+    width: 100%;
+    max-width: 1200px;
 }
 
-.profile-heading {
-    grid-area: heading;
-    align-self: end;
-}
-
-.profile-heading .eyebrow {
-    margin-bottom: 10px;
+.profile-kiri {
+    width: 48%;
 }
 
 .profile-photo {
-    grid-area: photo;
     height: 620px;
     overflow: hidden;
-    margin: 0;
 }
 
 .profile-photo img {
@@ -290,13 +299,16 @@ h1 {
     height: 100%;
     object-fit: cover;
     object-position: center top;
-    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 100%);
     mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 100%);
 }
 
-.profile-text {
-    grid-area: text;
-    align-self: start;
+.profile-kanan {
+    width: 52%;
+}
+
+.profile-heading .eyebrow {
+    margin-bottom: 10px;
 }
 
 .profile-text p {
@@ -307,39 +319,80 @@ h1 {
     text-align: justify;
 }
 
-.profile-text p:last-child {
-    margin-bottom: 0;
+/* ================= 4. KOTAK KARTU (FAKTA SEJARAH, SIMPULAN, DALIL) ================= */
+.info-card {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 40px 48px;
+    background-color: #e8edf4;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    box-shadow: 0 16px 36px rgba(39, 67, 48, 0.12);
 }
 
+.info-card p {
+    color: #17513d;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    line-height: 1.65;
+    text-align: justify;
+}
+
+.simpulan-card p {
+    text-indent: 45px;
+}
+
+/* ================= 5. TAMPILAN RESPONSIF (TABLET & HP) ================= */
 @media (max-width: 900px) {
     .hero {
-        /* grid-template-columns: 80px minmax(208px, 0.9fr) minmax(240px, 1.2fr); */
-        padding-right: 32px;
+        flex-wrap: wrap;
         padding-left: 32px;
+        padding-right: 32px;
     }
 
-    .hero-info {
-        grid-column: 2 / -1;
-        padding: 0;
+    .hero-title {
+        width: 45%;
     }
 
-    .hero-info > p {
-        max-width: 368px;
+    h1 {
+        font-size: 56px;
+        letter-spacing: -2px;
     }
 
     .hero-person {
+        width: 55%;
+    }
+
+    .person-image {
         width: 100%;
-        margin-left: 0;
+    }
+
+    .hero-info {
+        width: 100%;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .kotak-kutipan {
+        max-width: 368px;
     }
 
     .profile-wrap {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "heading"
-            "photo"
-            "text";
+        flex-direction: column;
         gap: 24px;
         max-width: 620px;
+    }
+
+    .profile-kiri,
+    .profile-kanan {
+        width: 100%;
+    }
+
+    .profile-heading {
+        text-align: center;
     }
 
     .profile-photo {
@@ -349,33 +402,26 @@ h1 {
         margin: 0 auto;
     }
 
-    .profile-heading {
-        text-align: center;
-    }
-
     .profile-text p {
-        font-size: 18px;
-        line-height: 1.6;
         text-align: left;
     }
 }
 
+/* Ukuran HP (Layar maksimal 640px) */
 @media (max-width: 640px) {
     .site-header {
-        top: 13.6px;
-        right: 13.6px;
-        left: 13.6px;
+        top: 14px;
+        left: 14px;
+        right: 14px;
     }
 
     .floating-nav {
         width: 100%;
         justify-content: center;
-        min-height: 60px;
         padding: 8px;
     }
 
     .nav-menu {
-        display: flex;
         justify-content: center;
         width: 100%;
         gap: 2px;
@@ -384,7 +430,6 @@ h1 {
     .nav-menu a {
         padding: 10px 8px;
         font-size: 12px;
-        text-align: center;
     }
 
     .nav-menu .home-link {
@@ -394,38 +439,26 @@ h1 {
     }
 
     .hero {
-        display: grid;
-        grid-template-columns: 1fr 1.4fr;
-        align-items: start;
-        min-height: 100svh;
+        flex-direction: column;
         padding: 112px 20px 48px;
     }
 
-    .hero-title {
-        grid-column: 2;
-        grid-row: 1;
+    .hero-title,
+    .hero-person,
+    .hero-info {
+        width: 100%;
     }
 
     h1 {
-        font-size: clamp(43.2px, 12vw, 80px);
+        font-size: 48px;
     }
 
     .hero-person {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        width: 100%;
-        height: auto;
-        margin: -16px 0 0;
+        margin-top: 16px;
     }
 
-    .hero-info {
-        grid-column: 1 / -1;
-        grid-row: 3;
-        padding: 0;
-    }
-
-    .hero-info > p {
-        max-width: 400px;
+    .kotak-kutipan {
+        max-width: 100%;
         margin-top: 16px;
     }
 
@@ -433,87 +466,21 @@ h1 {
         padding: 96px 20px 48px;
     }
 
-    .profile-wrap {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "heading"
-            "photo"
-            "text";
-        gap: 24px;
-    }
-
     .profile-photo {
-        width: min(300px, 78%);
+        width: 80%;
+        max-width: 300px;
         height: 400px;
-        margin: 0 auto;
     }
 
     .profile-text p {
         font-size: 16px;
-        line-height: 1.55;
     }
 
-}
+    .info-card {
+        padding: 28px 24px;
+    }
 
-/* khusus bar simpulan */
-.feature-cardss{
-    max-width: 1500px;
-    margin: 0 auto;
-    padding: 40px 48px;
-    background-color:#e8edf4 ;       
-    border: 2px solid #e8edf4;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px gray;
-    color: #1e4734;
+    .content-section h2 {
+        font-size: 40px;
+    }
 }
-.feature-cardss h2{
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 70px;
-    font-weight: 700;
-    text-emphasis-color:#1e4734;
-    margin-bottom: 20px;
-    text-align: left;
-}
-.feature-cardss p{
-    font-family: 'Times New Roman', Times, serif;
-    font-weight:500;
-    font-size: 1.3rem;
-    line-height: 31px;
-    text-align: justify;
-    text-indent: 45px;
-    margin-bottom: 0;
-}
-/* end simpulan */
-
-/* peristiwa */
-.sejarah-card{
-    max-width: 1500px;
-    margin: 0 auto;
-    padding: 40px 48px;
-    background-color:#e8edf4 ;       
-    border: 2px solid #e8edf4;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px gray;
-}
-
-.sejarah-card p{
-    font-family: 'Times New Roman', Times, serif;
-    font-size:1.3rem;
-}
-/* end peristiwa */
-
-/* Dalil */
-.dalil-card{
-    max-width: 1500px;
-    margin: 0 auto;
-    padding: 30px 48px;
-    background-color: #e8edf4;
-    border: 2px solid #e8edf4;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px gray;
-}
-.dalil-card p{
-    font-family: 'Times New Roman', Times, serif;
-    font-size:1.3rem;
-}
-/* End Dalil */
