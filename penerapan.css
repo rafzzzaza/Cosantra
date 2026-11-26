@@ -1,0 +1,678 @@
+/* =========================================
+   FONT DAN PENGATURAN DASAR
+========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap");
+
+:root {
+  --green-900: #17513d;
+  --green-700: #315f4d;
+  --green-500: #668675;
+
+  --ink-muted: #53665d;
+
+  --background: #e8edf4;
+  --surface: rgba(255, 255, 255, 0.72);
+  --surface-soft: #f5f7f8;
+
+  --line: rgba(23, 81, 61, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "DM Sans", sans-serif;
+  color: var(--green-900);
+  background-color: var(--background);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================================
+   1. HERO
+========================================= */
+
+.penerapan-hero {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 100vh;
+  padding: 150px 10% 100px;
+
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 760px;
+}
+
+.eyebrow {
+  display: inline-block;
+
+  color: #668675;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  margin: 24px 0;
+
+  color: var(--green-900);
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 700;
+
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.hero-content p {
+  max-width: 580px;
+
+  margin: 0;
+
+  color: #52665d;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 32px;
+  padding: 14px 23px;
+
+  color: white;
+  background-color: var(--green-900);
+
+  border-radius: 999px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: var(--green-700);
+  transform: translateY(-3px);
+}
+
+.hero-button span {
+  font-size: 18px;
+}
+
+/* Hiasan lingkaran */
+
+.lingkaran-kiri-1,
+.lingkaran-kiri-2,
+.lingkaran-kiri-3,
+.lingkaran-kanan-1,
+.lingkaran-kanan-2,
+.lingkaran-kanan-3 {
+  position: absolute;
+  z-index: 0;
+
+  border: 1px solid rgba(48, 93, 76, 0.16);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.lingkaran-kiri-1 {
+  width: 672px;
+  height: 672px;
+  top: 7%;
+  left: -496px;
+}
+
+.lingkaran-kiri-2 {
+  width: 624px;
+  height: 624px;
+  top: 10%;
+  left: -472px;
+}
+
+.lingkaran-kiri-3 {
+  width: 576px;
+  height: 576px;
+  top: 13%;
+  left: -448px;
+}
+
+.lingkaran-kanan-1 {
+  width: 672px;
+  height: 672px;
+  right: -400px;
+  bottom: -272px;
+}
+
+.lingkaran-kanan-2 {
+  width: 624px;
+  height: 624px;
+  right: -376px;
+  bottom: -248px;
+}
+
+.lingkaran-kanan-3 {
+  width: 576px;
+  height: 576px;
+  right: -352px;
+  bottom: -224px;
+}
+
+.hero-decoration {
+  position: absolute;
+  right: 12%;
+  bottom: 20%;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  opacity: 0.7;
+}
+
+.decoration-circle {
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+  background: #668675;
+}
+
+.decoration-text {
+  color: var(--green-700);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   2. BAGIAN PENJELASAN
+========================================= */
+
+.penerapan-section {
+  padding: 100px 24px;
+}
+
+.section-heading {
+  max-width: 760px;
+  margin: 0 auto 38px;
+
+  text-align: center;
+}
+
+.section-heading h2 {
+  margin: 14px 0;
+
+  color: var(--green-900);
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+
+  line-height: 1.25;
+}
+
+.section-intro {
+  max-width: 680px;
+  margin: 0 auto;
+
+  color: var(--ink-muted);
+
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.intro-card {
+  max-width: 1000px;
+  margin: auto;
+
+  padding: clamp(28px, 5vw, 55px);
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+
+  box-shadow: 0 18px 50px rgba(39, 67, 48, 0.09);
+}
+
+.intro-card p {
+  margin: 0 0 18px;
+
+  color: #344e42;
+
+  font-size: 16px;
+  line-height: 1.9;
+
+  text-align: justify;
+}
+
+.intro-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   3. GALERI FOTO
+========================================= */
+
+.gallery-section {
+  padding: 100px 7%;
+
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.gallery-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 28px;
+
+  width: 100%;
+  max-width: 1120px;
+
+  margin: 55px auto 0;
+}
+
+.gallery-card {
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 22px;
+
+  box-shadow: 0 16px 36px rgba(39, 67, 48, 0.09);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow: 0 22px 42px rgba(39, 67, 48, 0.14);
+}
+
+.gallery-image {
+  position: relative;
+
+  width: 100%;
+  height: 290px;
+
+  overflow: hidden;
+
+  background: #dfe8e1;
+}
+
+.gallery-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover .gallery-image img {
+  transform: scale(1.05);
+}
+
+.image-number {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+
+  color: white;
+  background: rgba(23, 81, 61, 0.85);
+
+  border-radius: 13px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  backdrop-filter: blur(8px);
+}
+
+.gallery-content {
+  padding: 28px 30px 32px;
+}
+
+.card-label {
+  color: #a17a43;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.gallery-content h3 {
+  margin: 10px 0 12px;
+
+  color: var(--green-900);
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 25px;
+}
+
+.gallery-content p {
+  margin: 0;
+
+  color: #52665d;
+
+  font-size: 15px;
+  line-height: 1.85;
+
+  text-align: justify;
+}
+
+/* =========================================
+   4. PENUTUP
+========================================= */
+
+.closing-section {
+  padding: 100px 24px;
+}
+
+.closing-card {
+  position: relative;
+
+  max-width: 1000px;
+  margin: auto;
+
+  padding: 65px 50px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+
+  box-shadow: 0 18px 50px rgba(39, 67, 48, 0.09);
+}
+
+.closing-mark {
+  display: block;
+
+  color: #668675;
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 75px;
+
+  line-height: 0.8;
+}
+
+.closing-card h2 {
+  margin: 25px 0 15px;
+
+  color: var(--green-900);
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.closing-card p {
+  max-width: 680px;
+  margin: auto;
+
+  color: var(--ink-muted);
+
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.back-button {
+  display: inline-block;
+
+  margin-top: 30px;
+  padding: 13px 25px;
+
+  color: white;
+  background: var(--green-900);
+
+  border-radius: 999px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.back-button:hover {
+  background: var(--green-700);
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   5. FOOTER
+========================================= */
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+
+  padding: 30px 20px;
+
+  color: #52665d;
+  background: rgba(255, 255, 255, 0.5);
+
+  border-top: 1px solid rgba(23, 81, 61, 0.1);
+
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+
+  color: var(--green-900);
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.site-footer span {
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .penerapan-hero {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .hero-decoration {
+    right: 8%;
+    bottom: 12%;
+  }
+
+  .gallery-grid {
+    gap: 20px;
+  }
+
+  .gallery-image {
+    height: 240px;
+  }
+
+  .gallery-content {
+    padding: 23px;
+  }
+}
+
+/* =========================================
+   7. RESPONSIVE HP
+========================================= */
+
+@media (max-width: 640px) {
+  .site-header {
+    top: 14px;
+    left: 8px;
+    right: 8px;
+  }
+
+  .floating-nav {
+    width: 100%;
+    justify-content: center;
+
+    padding: 8px;
+
+    overflow-x: auto;
+  }
+
+  .nav-menu {
+    width: max-content;
+    justify-content: flex-start;
+    gap: 2px;
+  }
+
+  .nav-menu a {
+    padding: 10px 9px;
+    font-size: 11px;
+  }
+
+  .nav-menu .home-link {
+    width: 38px;
+    height: 38px;
+    padding: 9px;
+  }
+
+  .penerapan-hero {
+    min-height: 90vh;
+
+    padding: 125px 24px 85px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .hero-decoration {
+    right: 25px;
+    bottom: 35px;
+  }
+
+  .penerapan-section {
+    padding: 75px 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .section-intro {
+    font-size: 15px;
+  }
+
+  .intro-card {
+    padding: 27px 22px;
+    border-radius: 22px;
+  }
+
+  .intro-card p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .gallery-section {
+    padding: 75px 20px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+
+    margin-top: 38px;
+  }
+
+  .gallery-image {
+    height: 235px;
+  }
+
+  .gallery-content {
+    padding: 23px;
+  }
+
+  .gallery-content h3 {
+    font-size: 23px;
+  }
+
+  .gallery-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .closing-section {
+    padding: 70px 20px;
+  }
+
+  .closing-card {
+    padding: 45px 23px;
+    border-radius: 22px;
+  }
+
+  .closing-card h2 {
+    font-size: 28px;
+  }
+
+  .closing-card p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   9. AKSESIBILITAS
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

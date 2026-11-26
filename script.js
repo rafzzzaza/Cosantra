@@ -1,22 +1,40 @@
-        const navLinks = [...document.querySelectorAll('.nav-menu a')];
-        const sections = [...document.querySelectorAll('.page-section')];
+"use strict";
 
-        const sectionObserver = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) {
-                    return;
-                }
+const navLinks = Array.from(
+  document.querySelectorAll(".nav-menu a[href^='#']"),
+);
+const sections = Array.from(document.querySelectorAll(".page-section[id]"));
 
-                navLinks.forEach((link) => {
-                    const isCurrent = link.getAttribute('href') === `#${entry.target.id}`;
-                    link.classList.toggle('is-active', isCurrent);
-                    if (isCurrent) {
-                        link.setAttribute('aria-current', 'page');
-                    } else {
-                        link.removeAttribute('aria-current');
-                    }
-                });
-            });
-        }, { rootMargin: '-40% 0px -50% 0px' });
+function setActiveLink(sectionId) {
+  navLinks.forEach((link) => {
+    const isCurrent = link.getAttribute("href") === `#${sectionId}`;
 
-        sections.forEach((section) => sectionObserver.observe(section));
+    link.classList.toggle("is-active", isCurrent);
+
+    if (isCurrent) {
+      link.setAttribute("aria-current", "location");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+}
+
+if ("IntersectionObserver" in window) {
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      const visibleSections = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+      if (visibleSections.length > 0) {
+        setActiveLink(visibleSections[0].target.id);
+      }
+    },
+    {
+      rootMargin: "-30% 0px -55% 0px",
+      threshold: [0, 0.15, 0.35, 0.6],
+    },
+  );
+
+  sections.forEach((section) => sectionObserver.observe(section));
+}

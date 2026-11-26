@@ -3,79 +3,82 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e8edf4" />
+    <meta
+      name="description"
+      content="Cosantra: iman, ketakwaan, dan kepedulian terhadap lingkungan."
+    />
     <title>Cosantra</title>
-    <!-- Menghubungkan file HTML dengan file desain CSS -->
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- ================= 1. MENU NAVIGASI (NAVBAR) ================= -->
+    <!-- Navigasi utama -->
     <header class="site-header">
-      <nav class="floating-nav">
+      <nav class="floating-nav" aria-label="Navigasi utama">
         <div class="nav-menu">
-          <!-- Tombol ikon rumah untuk kembali ke paling atas -->
-          <a href="#home" class="home-link" aria-label="Home">
-            <svg class="home-icon" viewBox="0 0 24 24">
+          <a
+            href="#home"
+            class="home-link"
+            aria-label="Kembali ke halaman utama"
+          >
+            <svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10M9.5 19.5v-6h5v6" />
             </svg>
           </a>
-          <!-- Link menu menuju bagian masing-masing berdasarkan ID -->
           <a href="#tentang">Tentang</a>
           <a href="#fitur">Fakta Sejarah</a>
           <a href="#simpulan">Simpulan</a>
+          <a href="#dalil">Dalil</a>
         </div>
       </nav>
     </header>
 
-    <!-- ================= KONTEN UTAMA ================= -->
     <main>
-      <!-- ================= 2. HALAMAN UTAMA (HERO) ================= -->
-      <section class="hero page-section" id="home">
-        <!-- Hiasan 3 Lingkaran Kiri -->
-        <div class="lingkaran-kiri-1"></div>
-        <div class="lingkaran-kiri-2"></div>
-        <div class="lingkaran-kiri-3"></div>
+      <!-- Halaman utama -->
+      <section class="hero page-section" id="home" aria-labelledby="hero-title">
+        <div class="lingkaran-kiri-1" aria-hidden="true"></div>
+        <div class="lingkaran-kiri-2" aria-hidden="true"></div>
+        <div class="lingkaran-kiri-3" aria-hidden="true"></div>
+        <div class="lingkaran-kanan-1" aria-hidden="true"></div>
+        <div class="lingkaran-kanan-2" aria-hidden="true"></div>
+        <div class="lingkaran-kanan-3" aria-hidden="true"></div>
 
-        <!-- Hiasan 3 Lingkaran Kanan -->
-        <div class="lingkaran-kanan-1"></div>
-        <div class="lingkaran-kanan-2"></div>
-        <div class="lingkaran-kanan-3"></div>
-
-        <!-- Kotak 1 (Kiri): Judul & Nama Tokoh -->
         <div class="hero-title">
           <p class="eyebrow">Cosantra</p>
-          <h1>Iman &<br />Ketakwaan<br />Tangguh</h1>
+          <h1 id="hero-title">Iman &amp;<br />Ketakwaan<br />Tangguh</h1>
           <p class="hero-author">
             <span>Prof. Dr. K.H.</span><br />Nasaruddin Umar, M.A.
           </p>
         </div>
 
-        <!-- Kotak 2 (Tengah): Foto Tokoh -->
         <div class="hero-person">
           <img
             src="img/Prof.png"
-            alt="Potret tokoh utama"
+            alt="Potret Prof. Dr. K.H. Nasaruddin Umar, M.A."
             class="person-image"
           />
         </div>
 
-        <!-- Kotak 3 (Kanan): Kotak Kutipan -->
         <div class="hero-info">
           <div class="kotak-kutipan">
-            <span class="petik-buka">“</span>
+            <span class="petik-buka" aria-hidden="true">“</span>
             <p>
-              Sekalipun banyak harapan yang belum terpenuhi, tapi Insyaallah
+              Sekalipun banyak harapan yang belum terpenuhi, tetapi insyaallah
               dengan keimanan dan ketakwaan yang tangguh, kita tetap bisa
               menikmatinya.
             </p>
-            <span class="petik-tutup">”</span>
+            <span class="petik-tutup" aria-hidden="true">”</span>
           </div>
         </div>
       </section>
 
-      <!-- ================= 3. PROFIL SINGKAT (TENTANG) ================= -->
-      <section class="content-section page-section" id="tentang">
+      <!-- Profil singkat -->
+      <section
+        class="content-section page-section"
+        id="tentang"
+        aria-labelledby="tentang-title"
+      >
         <div class="profile-wrap">
-          <!-- Kotak Kiri: Foto Profil -->
           <div class="profile-kiri">
             <div class="profile-photo">
               <img
@@ -85,149 +88,319 @@
             </div>
           </div>
 
-          <!-- Kotak Kanan: Judul + Paragraf Teks -->
           <div class="profile-kanan">
             <div class="profile-heading">
               <p class="eyebrow">Profil Singkat</p>
-              <h2>Tentang</h2>
+              <h2 id="tentang-title">Tentang</h2>
             </div>
 
             <div class="profile-text">
               <p>
-                Prof. Dr. K.H. Nasaruddin Umar, M.A. lahir di Ujung-Bone,
-                Sulawesi Selatan, pada 23 Juni 1959. Beliau dibesarkan di
-                lingkungan religius yang kuat dan menimba ilmu dasar agama di
-                Pesantren As’adiyah Sengkang, Sulawesi Selatan.
+                Prof. Dr. K.H. Nasaruddin Umar, M.A. lahir di Ujung, Kabupaten
+                Bone, Sulawesi Selatan, pada 23 Juni 1959. Beliau dibesarkan
+                dalam lingkungan religius dan menimba ilmu agama di Pesantren
+                As’adiyah, Sengkang, Sulawesi Selatan.
               </p>
               <p>
-                Asal-usul hidupnya ditempa melalui ketekunan belajar di
-                pesantren tradisional sebelum melanjutkan pendidikan tinggi
-                hingga meraih gelar doktor. Perjalanan akademisnya membawanya
-                menjelajahi berbagai universitas dunia seperti McGill, Leiden,
-                dan Sorbonne.
+                Ketekunannya dalam menuntut ilmu di pesantren menjadi salah satu
+                bagian penting dalam perjalanan pendidikannya. Beliau kemudian
+                melanjutkan pendidikan tinggi hingga meraih gelar doktor.
+                Perjalanan akademiknya membawanya menempuh studi di sejumlah
+                perguruan tinggi, antara lain McGill, Leiden, dan Sorbonne.
               </p>
               <p>
-                Hingga kini, beliau dikenal luas sebagai seorang cendekiawan
-                Muslim, Imam Besar Masjid Istiqlal, serta tokoh yang aktif
-                mengampanyekan isu-isu keagamaan yang moderat.
+                Beliau dikenal sebagai cendekiawan Muslim, Imam Besar Masjid
+                Istiqlal, serta tokoh yang aktif menyuarakan pemahaman keagamaan
+                yang moderat.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ================= 4. FAKTA SEJARAH ================= -->
-      <section class="content-section page-section" id="fitur">
-        <div class="info-card">
-          <h2>Fakta Sejarah</h2>
-          <p>
-            Perjalanan hidup Prof. Nasaruddin dipenuhi dengan dedikasi di bidang
-            pendidikan, keagamaan, dan sosial kemasyarakatan. Semasa muda,
-            beliau menghadapi tantangan hidup sebagai seorang santri yang hidup
-            mandiri dan penuh keterbatasan di daerah asalnya. Konflik modern
-            seperti krisis ekologi dan kerusakan alam akibat ulah manusia
-            kemudian menjadi perhatian besar dalam pemikirannya. Momen
-            menyenangkan baginya adalah ketika beliau berhasil menyebarkan
-            pemahaman Islam yang ramah lingkungan kepada masyarakat luas. Beliau
-            memecahkan masalah krisis lingkungan melalui pendekatan teologis,
-            yakni dengan mengintegrasikan nilai-nilai pelestarian alam ke dalam
-            khotbah dan risalah keagamaan.
-          </p>
-          <p>
-            Di masa kini, perjuangan beliau berlanjut melalui kepemimpinannya di
-            Masjid Istiqlal yang bertransformasi menjadi masjid ramah lingkungan
-            pertama di dunia yang bersertifikasi hijau (green mosque). Beliau
-            menghadapi berbagai hambatan dalam mengubah paradigma masyarakat
-            yang kerap mengabaikan kebersihan dan kelestarian alam sekitar rumah
-            ibadah. Tantangan tersebut diatasi dengan membangun fasilitas ramah
-            lingkungan seperti panel surya, sistem daur ulang air, dan gerakan
-            hemat energi. Melalui langkah-langkah konkret ini, beliau
-            membuktikan bahwa rumah ibadah dapat menjadi pelopor utama dalam
-            menjaga kelestarian bumi.
-          </p>
+      <!-- Fakta sejarah -->
+      <section
+        class="content-section page-section"
+        id="fitur"
+        aria-labelledby="fakta-title"
+      >
+        <div class="info-card history-card">
+          <div class="section-heading">
+            <h2 id="fakta-title">Fakta Sejarah</h2>
+            <p class="section-intro">
+              Perjalanan Prof. Nasaruddin Umar mencakup kiprah dalam bidang
+              pendidikan, keagamaan, dan kepedulian terhadap lingkungan.
+            </p>
+          </div>
+
+          <div class="history-grid">
+            <article class="history-item">
+              <span class="history-number" aria-hidden="true">01</span>
+              <div>
+                <h3>Masa pendidikan dan pembentukan pemikiran</h3>
+                <p>
+                  Semasa muda, beliau menjalani kehidupan sebagai santri yang
+                  mandiri di tengah berbagai keterbatasan. Pengalaman tersebut
+                  menjadi bagian dari perjalanan hidup dan pendidikannya. Dalam
+                  perkembangan pemikirannya, isu krisis ekologi dan kerusakan
+                  lingkungan akibat aktivitas manusia turut menjadi perhatian.
+                  Beliau menyampaikan pentingnya kepedulian terhadap alam
+                  melalui pendekatan teologis, dengan mengintegrasikan
+                  nilai-nilai pelestarian lingkungan ke dalam khotbah dan
+                  tulisan keagamaan.
+                </p>
+              </div>
+            </article>
+
+            <article class="history-item">
+              <span class="history-number" aria-hidden="true">02</span>
+              <div>
+                <h3>Masjid Istiqlal dan kepedulian lingkungan</h3>
+                <p>
+                  Dalam kiprahnya di Masjid Istiqlal, upaya mewujudkan masjid
+                  yang ramah lingkungan menjadi salah satu bentuk kontribusi
+                  nyata. Upaya tersebut menghadapi tantangan, termasuk membangun
+                  kesadaran masyarakat untuk menjaga kebersihan dan kelestarian
+                  lingkungan di sekitar rumah ibadah. Sejumlah fasilitas dan
+                  langkah ramah lingkungan, seperti panel surya, sistem daur
+                  ulang air, dan penghematan energi, menjadi bagian dari upaya
+                  tersebut. Langkah ini menunjukkan bahwa rumah ibadah dapat
+                  berperan dalam mengajak masyarakat menjaga bumi.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <!-- ================= 5. SIMPULAN ================= -->
-      <section class="content-section page-section" id="simpulan">
+      <!-- Simpulan -->
+      <section
+        class="content-section page-section"
+        id="simpulan"
+        aria-labelledby="simpulan-title"
+      >
         <div class="info-card simpulan-card">
-          <h2>Simpulan</h2>
-          <p>
-            Ulasan dan kesan mendalam layak disematkan kepada Prof. Nasaruddin
-            atas konsistensinya memadukan antara spiritualitas Islam dan
-            kepedulian ekologis. Beliau menegaskan bahwa menjaga alam adalah
-            bagian dari iman dan bentuk zikir sosial yang nyata. Pesan moral
-            yang dapat dipetik dari keteladanan beliau adalah bahwa manusia
-            tidak boleh melakukan eksploitasi alam secara sembarangan, melainkan
-            harus bertindak sebagai penjaga bumi yang amanah. Berkat dedikasi
-            luar biasa tersebut, beliau telah menerima berbagai penghargaan
-            bergengsi, termasuk Bintang Mahaputera Utama dari pemerintah
-            Republik Indonesia. Pengakuan negara ini menjadi bukti nyata bahwa
-            gagasan ekoteologi yang beliau usung memberikan dampak besar bagi
-            pembangunan karakter bangsa yang peduli lingkungan.
-          </p>
-          <p>
-            Hubungan horizontal sesama manusia dan alam semesta merupakan pilar
-            penting dalam ajaran Islam yang komprehensif. Refleksi penulis
-            menunjukkan bahwa figur Prof. Nasaruddin Umar berhasil mengubah cara
-            pandang masyarakat bahwa agama tidak hanya mengatur hubungan
-            vertikal dengan Tuhan. Sosoknya menjadi teladan nyata seorang ulama
-            yang tidak hanya fasih melantunkan ayat suci, tetapi konsisten
-            mengamalkannya dalam menjaga kelestarian alam. Beliau menginspirasi
-            generasi muda untuk senantiasa merawat lingkungan demi
-            keberlangsungan kehidupan masa depan yang lebih baik. Dengan
-            demikian, jejak langkah pemikirannya akan terus menjadi warisan
-            berharga bagi terwujudnya peradaban yang harmonis antara nilai
-            religius dan kelestarian bumi.
-          </p>
+          <div class="section-heading">
+            <h2 id="simpulan-title">Simpulan</h2>
+          </div>
+          <div class="conclusion-copy">
+            <p>
+              Prof. Nasaruddin Umar patut diapresiasi atas konsistensinya dalam
+              memadukan nilai-nilai spiritualitas Islam dengan kepedulian
+              terhadap lingkungan. Beliau mengingatkan bahwa menjaga alam
+              merupakan bagian dari keimanan dan bentuk kepedulian sosial.
+              Manusia tidak seharusnya mengeksploitasi alam secara berlebihan,
+              melainkan memiliki tanggung jawab untuk menjaga dan melestarikan
+              bumi.
+            </p>
+            <p>
+              Kiprah beliau menunjukkan bahwa ajaran agama tidak hanya berkaitan
+              dengan hubungan manusia dengan Tuhan, tetapi juga mengajarkan
+              tanggung jawab terhadap sesama manusia dan alam semesta.
+              Kepedulian terhadap lingkungan dapat diwujudkan melalui tindakan
+              nyata, seperti menjaga kebersihan, menghemat energi, dan
+              menggunakan sumber daya secara bijaksana.
+            </p>
+            <p>
+              Keteladanan tersebut dapat menjadi inspirasi bagi generasi muda
+              untuk merawat lingkungan demi keberlangsungan kehidupan pada masa
+              mendatang. Dengan demikian, nilai-nilai keagamaan dan kepedulian
+              ekologis dapat berjalan beriringan dalam membangun kehidupan yang
+              lebih harmonis.
+            </p>
+          </div>
+          <div class="conclusion-highlight">
+            <span class="highlight-mark" aria-hidden="true">“</span>
+            <p>Menjaga kelestarian alam merupakan tanggung jawab bersama.</p>
+          </div>
         </div>
       </section>
 
-      <!-- ================= 6. DALIL ================= -->
-      <section class="content-section page-section" id="dalil">
-        <div class="info-card">
-          <h2>Dalil</h2>
-          <p>Dalil tentang Lingkungan Hidup</p>
-          <p>Surat Ar-Rum ayat 41:</p>
-          <p>
-            ظَهَرَ الْفَسَا دُ فِى الْبَرِّ وَا لْبَحْرِ بِمَا كَسَبَتْ اَيْدِى
-            النَّا سِ لِيُذِيْقَهُمْ بَعْضَ الَّذِيْ عَمِلُوْا لَعَلَّهُمْ
-            يَرْجِعُوْنَ
-          </p>
-          <p>
-            zhoharol-fasaadu fil-barri wal-bahri bimaa kasabat aidin-naasi
-            liyuziiqohum ba'dhollazii 'amiluu la'allahum yarji'uun
-          </p>
-          <p>
-            "Telah tampak kerusakan di darat dan di laut disebabkan perbuatan
-            tangan manusia; Allah menghendaki agar mereka merasakan sebagian
-            dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan yang
-            benar)." (QS. Ar-Rum 30: Ayat 41)
-          </p>
+      <!-- Dalil -->
+      <section
+        class="content-section page-section"
+        id="dalil"
+        aria-labelledby="dalil-title"
+      >
+        <div class="info-card dalil-card">
+          <div class="section-heading">
+            <h2 id="dalil-title">Dalil</h2>
+            <p class="section-intro">
+              Ayat-ayat Al-Qur’an yang mengingatkan manusia untuk tidak membuat
+              kerusakan dan menjaga bumi.
+            </p>
+          </div>
 
-          <br /><br />
+          <article class="verse-card" aria-labelledby="rum-title">
+            <div class="verse-heading">
+              <span class="verse-label">QS. Ar-Rūm [30]: 41</span>
+              <h3 id="rum-title">Larangan merusak lingkungan</h3>
+            </div>
+            <p class="arabic-text" lang="ar" dir="rtl">
+              ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي
+              النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ
+              يَرْجِعُونَ
+            </p>
+            <div class="verse-detail">
+              <h4>Transliterasi</h4>
+              <p class="transliteration">
+                zhoharol-fasaadu fil-barri wal-bahri bimaa kasabat aidin-naasi
+                liyuziiqohum ba'dhollazii 'amiluu la'allahum yarji'uun.
+              </p>
+              <h4>Terjemahan</h4>
+              <blockquote>
+                Telah tampak kerusakan di darat dan di laut disebabkan perbuatan
+                tangan manusia; Allah menghendaki agar mereka merasakan sebagian
+                dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan
+                yang benar).
+              </blockquote>
+            </div>
+          </article>
 
-          <p>Surat Al-A'raf Ayat 56</p>
-          <p>
-            وَلَا تُفْسِدُوْا فِى الْاَ رْضِ بَعْدَ اِصْلَا حِهَا وَا دْعُوْهُ
-            خَوْفًا وَّطَمَعًا ۗ اِنَّ رَحْمَتَ اللّٰهِ قَرِيْبٌ مِّنَ
-            الْمُحْسِنِيْنَ
-          </p>
-          <p>
-            wa laa tufsiduu fil-ardhi ba'da ishlaahihaa wad'uuhu khoufaw wa
-            thoma'aa, inna rohmatallohi qoriibum minal-muhsiniin
-          </p>
-          <p>
-            "Dan janganlah kamu berbuat kerusakan di bumi setelah (diciptakan)
-            dengan baik. Berdoalah kepada-Nya dengan rasa takut dan penuh
-            harap. Sesungguhnya rahmat Allah sangat dekat kepada orang yang
-            berbuat kebaikan." (QS. Al-A'raf 7: Ayat 56)
-          </p>
+          <article class="verse-card" aria-labelledby="araf-title">
+            <div class="verse-heading">
+              <span class="verse-label">QS. Al-A‘rāf [7]: 56</span>
+              <h3 id="araf-title">Larangan membuat kerusakan di bumi</h3>
+            </div>
+            <p class="arabic-text" lang="ar" dir="rtl">
+              وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا وَادْعُوهُ
+              خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِنَ
+              الْمُحْسِنِينَ
+            </p>
+            <div class="verse-detail">
+              <h4>Transliterasi</h4>
+              <p class="transliteration">
+                wa laa tufsiduu fil-ardhi ba'da ishlaahihaa wad'uuhu khoufaw wa
+                thoma'aa, inna rohmatallohi qoriibum minal-muhsiniin.
+              </p>
+              <h4>Terjemahan</h4>
+              <blockquote>
+                Dan janganlah kamu berbuat kerusakan di bumi setelah
+                (diciptakan) dengan baik. Berdoalah kepada-Nya dengan rasa takut
+                dan penuh harap. Sesungguhnya rahmat Allah sangat dekat kepada
+                orang yang berbuat kebaikan.
+              </blockquote>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section
+        class="content-section page-section"
+        id="daftar-pustaka"
+        aria-labelledby="pustaka-title"
+      >
+        <div class="pustaka-container">
+          <div class="section-heading">
+            <p class="eyebrow">Referensi dan Sumber Informasi</p>
+            <h2 id="pustaka-title">Daftar Pustaka</h2>
+            <p class="section-intro">
+              Sumber referensi yang digunakan sebagai landasan informasi dan
+              pembahasan dalam website Cosantra.
+            </p>
+          </div>
+
+          <div class="pustaka-list">
+            <!-- Referensi 1 -->
+            <article class="pustaka-item">
+              <div class="pustaka-number">01</div>
+              <div class="pustaka-info">
+                <span class="pustaka-category">Sumber Keagamaan</span>
+                <h3>Al-Qur'an dan Terjemahannya</h3>
+                <p>
+                  Kementerian Agama Republik Indonesia. Al-Qur'an, khususnya
+                  Surah Ar-Rum ayat 41 dan Surah Al-A'raf ayat 56.
+                </p>
+                <a
+                  href="https://quran.kemenag.go.id/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Kunjungi Qur'an Kemenag
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Referensi 2 -->
+            <article class="pustaka-item">
+              <div class="pustaka-number">02</div>
+              <div class="pustaka-info">
+                <span class="pustaka-category">Pedoman Bahasa</span>
+                <h3>Pedoman Umum Ejaan Bahasa Indonesia (EYD V)</h3>
+                <p>
+                  Badan Pengembangan dan Pembinaan Bahasa. Pedoman penggunaan
+                  ejaan bahasa Indonesia.
+                </p>
+                <a
+                  href="https://ejaan.kemendikdasmen.go.id/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Kunjungi EYD V
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Referensi 3 -->
+            <article class="pustaka-item">
+              <div class="pustaka-number">03</div>
+              <div class="pustaka-info">
+                <span class="pustaka-category">Kamus Bahasa</span>
+                <h3>Kamus Besar Bahasa Indonesia (KBBI)</h3>
+                <p>
+                  Badan Pengembangan dan Pembinaan Bahasa. Digunakan sebagai
+                  rujukan pemeriksaan kata baku dan makna kata dalam bahasa
+                  Indonesia.
+                </p>
+                <a
+                  href="https://kbbi.kemdikbud.go.id/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Kunjungi KBBI
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Referensi 4 -->
+            <article class="pustaka-item">
+              <div class="pustaka-number">04</div>
+              <div class="pustaka-info">
+                <span class="pustaka-category">Referensi Tokoh</span>
+                <h3>Profil dan Riwayat Prof. Nasaruddin Umar</h3>
+                <p>
+                  Tambahkan nama penulis atau lembaga, judul halaman, tahun
+                  publikasi, dan alamat sumber biografi yang benar-benar
+                  digunakan dalam penyusunan website.
+                </p>
+                <a
+                  href="https://www.google.com/url?sa=i&source=web&rct=j&url=https://demo.nuo.or.id/index.php/profil&ved=2ahUKEwjQ7o2chJOYAxWfRPEDHf7pGBgQy_kOegYIAAgNEAo&opi=89978449&cd&psig=AOvVaw1SbjKrPghN0o387_gVQrdd&ust=1795143344657000"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Kunjungi sumber profil
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+          <a href="penerapan.html" class="back-button">
+            Penerapan dalam lingkungan hidup
+          </a>
+
+          <div class="pustaka-footer">
+            <p>
+              Setiap sumber dicantumkan sebagai bentuk penghargaan terhadap
+              karya dan informasi yang menjadi landasan penyusunan website
+              Cosantra.
+            </p>
+            <span>Cosantra — Iman, Ketakwaan, dan Kepedulian Lingkungan</span>
+          </div>
         </div>
       </section>
     </main>
-
-    <!-- Menghubungkan file JavaScript -->
     <script src="script.js"></script>
   </body>
 </html>
